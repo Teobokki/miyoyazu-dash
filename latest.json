@@ -1,13 +1,11 @@
 {
-  "version": "1.0.2",
-  "release_url": "https://github.com/Teobokki/miyoyazu-dash/releases/tag/v1.0.2",
-  "url": "https://github.com/Teobokki/miyoyazu-dash/releases/download/v1.0.2/MIYOYAZU-DASH-Setup-1.0.2.exe",
-  "installer_url": "https://github.com/Teobokki/miyoyazu-dash/releases/download/v1.0.2/MIYOYAZU-DASH-Setup-1.0.2.exe",
-  "full_url": "https://github.com/Teobokki/miyoyazu-dash/releases/download/v1.0.2/MIYOYAZU-DASH-1.0.2-Windows-x64.zip",
-  "portable_url": "https://github.com/Teobokki/miyoyazu-dash/releases/download/v1.0.2/MIYOYAZU-DASH-Portable.exe",
-  "sha256": "23650bf26887238da182600259f963cc5bc76094cf9d548f6e2115dcbe99a9eb",
-  "zip_sha256": "9356170f9ca592f48b25d00d10fbd56c48bb45ff3957d4151cbdc8f3428e8a2e",
-  "portable_sha256": "5985aa7bd2860573cbda0729ab2f4ef1f641ce5b6d5375aa604c086dd1e22945",
-  "released": "2026-11-05",
-  "notes": "Automatic in-game camera: follows Miyoyazu, swings into turns, looks ahead into jumps and landings, soft pull-in when blocked. Mouse to peek, C toggles AUTO CAMERA. 60 stages, per-user installer."
+  "version": "1.0.3",
+  "release_url": "https://github.com/Teobokki/miyoyazu-dash/releases/tag/v1.0.3",
+  "url": "https://github.com/Teobokki/miyoyazu-dash/releases/download/v1.0.3/MIYOYAZU-DASH-Setup-1.0.3.exe",
+  "installer_url": "https://github.com/Teobokki/miyoyazu-dash/releases/download/v1.0.3/MIYOYAZU-DASH-Setup-1.0.3.exe",
+  "portable_url": "https://github.com/Teobokki/miyoyazu-dash/releases/download/v1.0.3/MIYOYAZU-DASH-Portable.exe",
+  "sha256": "b9921eda78323d02c289f6732c81fa9e2d3ed6c77bbbd86f8d3a03a72b0b4435",
+  "portable_sha256": "eb847a3663c23e5d4fbf7b70ff649fc7a2341e220c4f5f992c3ae48d9e43af8e",
+  "released": "2026-12-14",
+  "notes": "E now opens the pause menu (press E again to resume). Esc no longer pauses: it is reserved for the HYPERION DIGITAL EX in-game overlay and still closes menus, phone and other windows. No other key used E, so nothing moved. Controls and on-screen hints updated."
 }
