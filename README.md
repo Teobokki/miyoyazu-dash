@@ -13,7 +13,7 @@ A 3D dash platformer from EX Inc./HYPERION DIGITAL. Play as **Miyoyazu** — run
 Ten stages per world with a real challenge ramp: early stages teach run / jump / dash and coin routes; mid stages open longer gaps and height changes; late stages shrink platforms, demand double-jumps and well-timed dashes, and layer twists under pressure. Some stages add a light twist: **TIME VEIL**, **GIANT STEP**, **LIGHT FALL**, **SKY FLIP**, or **RUSH WIND**.
 
 ## Controls
-WASD move (**A** left, **D** right), Space jump / double-jump, Shift dash, Esc pause. Mouse to peek (auto camera takes back over), **C** toggles AUTO CAMERA.
+WASD move (**A** left, **D** right), Space jump / double-jump, Shift dash, E pause. Mouse to peek (auto camera takes back over), **C** toggles AUTO CAMERA.
 
 ## Audio
 Retro energizing beds (menu + stage loops) and punchy 90s-style blips — square/pulse/noise, not cutesy.
@@ -25,6 +25,6 @@ The gameplay camera frames Miyoyazu automatically: it swings behind her run dire
 Third-person / over-shoulder camera, filmic colour grade and grain, RTX / EX HD modes. No bloom.
 
 ## Windows
-Per-user installer (no admin) or portable zip. Saves in `%APPDATA%\EX Inc\MIYOYAZU DASH`.
+Per-user installer (no admin) or standalone portable .exe. Saves in `%APPDATA%\EX Inc\MIYOYAZU DASH`.
 
 ©2026 EX Inc./HYPERION DIGITAL ©2026

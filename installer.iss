@@ -1,4 +1,4 @@
-#define MyVer "1.0.2"
+#define MyVer "1.0.3"
 [Setup]
 AppId={{DD54B7E7-3FF7-4CC2-8A96-B562E8341B00}
 AppName=MIYOYAZU DASH

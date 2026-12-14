@@ -1,8 +1,8 @@
-"""MIYOYAZU DASH  v1.0.2
+"""MIYOYAZU DASH  v1.0.3
 3D platformer: run, jump, collect coins, clear ~60 stages as Miyoyazu.
 ©2026 EX Inc./HYPERION DIGITAL ©2026"""
 import os, sys, json, math, random, time, threading, traceback
-VERSION = "1.0.2"
+VERSION = "1.0.3"
 HERE = getattr(sys, "_MEIPASS", os.path.dirname(os.path.abspath(__file__)))
 def A(*p):
     from panda3d.core import Filename
@@ -137,7 +137,7 @@ class App(ShowBase):
         self.setup_grade()
         self.load_sounds()
         self.set_volume()
-        for k in ("w", "a", "s", "d", "space", "escape", "shift", "lshift", "rshift",
+        for k in ("w", "a", "s", "d", "space", "escape", "e", "shift", "lshift", "rshift",
                   "arrow_up", "arrow_down", "arrow_left", "arrow_right", "enter", "return"):
             self.accept(k, self._kd, [k]); self.accept(k + "-up", self._ku, [k])
         self.accept("c", self.toggle_auto_cam)
@@ -244,7 +244,7 @@ class App(ShowBase):
 
     def _kd(self, k):
         self.keys.add(k); self.pressed_keys.add(k)
-        if k == "escape":
+        if k == "e":      # E opens / closes the pause menu (Esc is reserved for the store overlay)
             if self.session and not self.paused: self.pause_menu()
             elif self.paused: self.resume()
             elif self.ui: pass
